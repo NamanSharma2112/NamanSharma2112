@@ -1,3 +1,10 @@
+<a href="https://namansharma.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamanSharma2112/NamanSharma2112/main/pet/pet-dark.svg">
+    <img alt="a tiny pixel hamster that eats my commits. it pops up, throws V-signs, says hi, i'm Naman, then puts on its glasses for full-stack engineer" src="https://raw.githubusercontent.com/NamanSharma2112/NamanSharma2112/main/pet/pet-light.svg" width="830">
+  </picture>
+</a>
+
 <h1 align="left">Hey, I'm Naman 👋</h1>
 
 **Full-stack engineer with an eye for design.** I build products end to end — from the database and APIs to pixel-perfect, animated interfaces that people actually enjoy using.
@@ -10,27 +17,5 @@ I sketch ideas on Excalidraw, build them in code, and ship them. A lot of my wor
   <a href="https://x.com/NamanSharma2112"><img src="https://img.shields.io/badge/X-@NamanSharma2112-000?style=flat-square&logo=x&logoColor=white" /></a>
   <a href="https://peerlist.io/namansharma"><img src="https://img.shields.io/badge/Peerlist-namansharma-00AA45?style=flat-square" /></a>
 </p>
-
-## GitHub Activity
-
-<img src="./contrib-heatmap.svg" width="100%" />
-
-
-
-
-### Featured work
-
-| Project | What it is | Built with |
-|---|---|---|
-| [**MotionKit**](https://github.com/NamanSharma2112/MotionKit) · [live](https://www.motionlib.me) | Production-ready animated React components — copy, paste, ship | React · TypeScript · Motion |
-| [**ChurnRate**](https://github.com/NamanSharma2112/churnrate) · [live](https://www.churnrate.fun) | Upload customer data, get ML-powered churn predictions per customer | Next.js · TypeScript · ML |
-| [**OpsPulse**](https://github.com/NamanSharma2112/OpsPulse) | Delivery & reliability signals for GitHub repos from webhook events | Go |
-| [**CrudeIQ**](https://github.com/NamanSharma2112/CrudeOilPrediction) | Oil-market intelligence dashboard with ML price forecasting | TypeScript · ML |
-| [**Flyby**](https://github.com/NamanSharma2112/Flyby) | Chrome extension — a tiny plane flies a banner across your screen before your next meeting | JS · Manifest V3 · Google Calendar |
-| [**Lead Management Platform**](https://github.com/NamanSharma2112/LeadMangementSystem) · [live](https://lead-mangement-system-one.vercel.app) | Decoupled full-stack monorepo for capturing and managing leads | Node · Express · TypeScript |
-| [**AI Coding Agent**](https://github.com/NamanSharma2112/ConversAIlabs) | Autonomous agent that explores a codebase and implements requirements | Python · LLMs |
-| [**Virgil launch video**](https://github.com/NamanSharma2112/heavenclip) | Frame-accurate recreation of a SaaS launch video in code | Remotion · React |
-
-
 
 <p align="left"><i>Open to full-stack / frontend roles and freelance builds — say hi on <a href="https://x.com/NamanSharma2112">X</a> or <a href="https://www.linkedin.com/in/namansharma--ns/">LinkedIn</a>.</i></p>
